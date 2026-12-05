@@ -124,3 +124,4 @@ This project is protected under a [Proprietary & Commercial Evaluation License](
 ## QA & Collaboration Notes
 - Local environment configuration template is provided in `.env.example`.
 - Questions and setup help are tracked in GitHub Discussions (Q&A).
+- Pull requests and release checklists follow standard QA verification guidelines.
