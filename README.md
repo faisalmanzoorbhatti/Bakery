@@ -120,3 +120,7 @@ The login page features **1-click autofill buttons** for rapid testing:
 
 ## 📄 License & Intellectual Property
 This project is protected under a [Proprietary & Commercial Evaluation License](LICENSE) &copy; 2024-2026 **Faisal Manzoor Bhatti**. Unauthorized commercial deployment, reselling, or redistribution without permission is strictly prohibited. For commercial licensing or custom bakery deployments, contact `faisalmanzoor11147@gmail.com`.
+
+## QA & Collaboration Notes
+- Local environment configuration template is provided in `.env.example`.
+- Questions and setup help are tracked in GitHub Discussions (Q&A).
